@@ -1,7 +1,7 @@
 [project]
-name = "probability-capital-budget-enough"
+name = "capital-budget-monte-carlo-analysis"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Python-based infrastructure analytics project evaluating the probability that a municipal capital budget will be sufficient under construction cost and schedule uncertainty"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
