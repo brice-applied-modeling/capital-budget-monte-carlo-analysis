@@ -41,7 +41,7 @@ Build and validate Monte Carlo model
 
 ## 2. Suggested repository structure
 
-See [Project Structure](../01_architecture/00_project_structure.md) for the Project Structure.
+See [Project Structure](../01_architecture/01_long_term_project_structure.md) for the Project Structure.
 
 The notebooks are for investigation and explanation; reusable transformation logic belongs in `src/` and should have tests. Exclude large or restricted raw files from Git where necessary; commit source manifests and retrieval instructions instead.
 

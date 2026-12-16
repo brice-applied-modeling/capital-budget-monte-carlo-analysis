@@ -123,7 +123,7 @@ Commit `pyproject.toml` and `uv.lock` for reproducibility. Set `requires-python 
 
 For the project structure, see the following location in the repository:
 
-[project structure](docs/01_architecture/00_project_structure.md)
+[project structure](docs/01_architecture/01_long_term_project_structure.md)
 
 *This is the target structure; directories and modules will be created as work progresses.*
 
