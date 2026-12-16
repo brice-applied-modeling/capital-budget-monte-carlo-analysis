@@ -76,6 +76,10 @@ capital-budget-monte-carlo-analysis/
 ├── src/
 │   └── capital_budget_mc/
 │       ├── __init__.py
+│       ├── analysis/
+│       │   ├── __init__.py
+│       │   ├── budget.py
+│       │   └── sensitivity.py
 │       ├── core/
 │       │   ├── __init__.py
 │       │   └── configuration.py
@@ -86,12 +90,9 @@ capital-budget-monte-carlo-analysis/
 │       ├── estimation/
 │       │   ├── __init__.py
 │       │   └── baseline.py
-│       ├── statistics/
+│       ├── reporting/
 │       │   ├── __init__.py
-│       │   └── descriptive.py
-│       ├── uncertainty/
-│       │   ├── __init__.py
-│       │   └── sampling.py
+│       │   └── visualization.py
 │       ├── risk/
 │       │   ├── __init__.py
 │       │   └── events.py
@@ -102,13 +103,13 @@ capital-budget-monte-carlo-analysis/
 │       ├── simulation/
 │       │   ├── __init__.py
 │       │   └── engine.py
-│       ├── analysis/
+│       ├── statistics/
 │       │   ├── __init__.py
-│       │   ├── budget.py
-│       │   └── sensitivity.py
-│       └── reporting/
+│       │   └── descriptive.py
+│       └── uncertainty/
 │           ├── __init__.py
-│           └── visualization.py
+│           └── sampling.py
+│
 ├── tests/
 │   ├── test_baseline.py
 │   ├── test_sampling.py
