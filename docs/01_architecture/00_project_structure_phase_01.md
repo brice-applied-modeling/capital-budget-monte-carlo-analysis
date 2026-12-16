@@ -16,8 +16,15 @@ capital-budget-monte-carlo-analysis/
 │   └── workflows/
 │       └── ci.yml
 ├── config/
-│   └── simulation.yaml
+│   ├── simulation.yaml
+│   ├── uncertainty_assumptions.yaml
+│   ├── schedule_assumptions.yaml
+│   ├── risk_events.yaml
+│   └── scenarios.yaml
+│
 ├── data/
+│   ├── inputs/
+│   │   └── baseline_estimate.csv
 │   ├── raw/
 │   │   ├── bid_tabulations/
 │   │   ├── cost_indices/
@@ -26,14 +33,10 @@ capital-budget-monte-carlo-analysis/
 │   ├── interim/
 │   ├── processed/
 │   ├── reference/
-│   ├── inputs/
-│   │   ├── baseline_estimate.csv
-│   │   ├── uncertainty_assumptions.csv
-│   │   ├── risk_events.csv
-│   │   └── schedule_assumptions.csv
 │   ├── source_register.csv
 │   ├── data_dictionary.csv
 │   └── README.md
+│
 ├── docs/
 │   ├── 00_project_overview/
 │   │   ├── 00_project_overview.md
@@ -42,7 +45,8 @@ capital-budget-monte-carlo-analysis/
 │   │   ├── 03_model_workflow_concept.md
 │   │   └── 04_assumptions_register.md
 │   ├── 01_architecture/
-│   │   └── 00_project_structure.md
+│   │   ├── 00_project_structure_phase_01.md
+│   │   └── 01_long_term_project_structure.md
 │   ├── 02_data_management/
 │   │   └── 00_data_workflow.md
 │   ├── 03_analytical_methodology/

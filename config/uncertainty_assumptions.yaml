@@ -1,12 +1,14 @@
 # uncertainty_assumptions.yaml
 
 cost_uncertainty:
-  open_cut_unit_price:
-    distribution: null
-    parameters: null
-    evidence_class: null
+  pipe_installation:
+    distribution: triangular
+    minimum_factor: 0.90
+    mode_factor: 1.00
+    maximum_factor: 1.25
 
-  hdd_unit_price:
-    distribution: null
-    parameters: null
-    evidence_class: null
+  hdd_installation:
+    distribution: triangular
+    minimum_factor: 0.85
+    mode_factor: 1.00
+    maximum_factor: 1.40

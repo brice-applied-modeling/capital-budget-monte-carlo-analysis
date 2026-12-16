@@ -1,13 +1,30 @@
-# Initial hypothetical project configuration; not a historical project budget.
+# Initial hypothetical project configuration; not a historical project
+# budget.
 project:
   name: "Municipal Water Transmission Main"
   scenario: "Intracoastal Waterway HDD Crossing"
   currency: USD
   budget_type: hypothetical
   pre_contingency_baseline_usd: 10734000
+  # owner_contingency_usd -> Additional funds reserved by the owner for
+  # uncertainty and unforeseen costs. This project's contingency is 15% 
+  # of the baseline estimate.
   owner_contingency_usd: 1610100
-  budget_usd: 12344100
+  # authorized_budget_usd -> Total available construction budget, including
+  # contingency.
+  authorized_budget_usd: 12344100
 
 simulation:
   iterations: 100000
   random_seed: 42
+
+analysis:
+  # Percentiles to calculate from the simulated construction
+  # costs. Each percentile represents the modeled probability
+  # that construction costs will be at or below that value.
+  percentiles:
+    - 10
+    - 50
+    - 80
+    - 90
+    - 95
