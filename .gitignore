@@ -142,7 +142,13 @@ $RECYCLE.BIN/
 # -----------------------------------------------------------------------------
 # Data files
 # -----------------------------------------------------------------------------
-data/raw/
-data/interim/
-data/processed/
-data/
+data/*
+
+# -----------------------------------------------------------------------------
+# Data exclusions (retain in version control)
+# -----------------------------------------------------------------------------
+!data/inputs/
+!data/inputs/**
+!data/README.md
+!data/data_dictionary.csv
+!data/source_register.csv

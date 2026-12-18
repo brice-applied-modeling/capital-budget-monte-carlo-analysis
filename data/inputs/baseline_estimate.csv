@@ -1,0 +1,11 @@
+item_id,description,category,quantity,unit,unit_price
+C01,16-inch open-cut water main,construction,14200,LF,340
+C02,16-inch HDD installation,construction,800,LF,1350
+C03,Isolation valves and appurtenances,construction,12,EA,28000
+C04,Connections and tie-ins,construction,4,EA,85000
+C05,"Pavement, sidewalk, and surface restoration",construction,1,LS,1150000
+C06,Traffic control and maintenance of traffic,construction,1,LS,420000
+C07,"Testing, disinfection, and commissioning",construction,1,LS,180000
+C08,Mobilization and general conditions,construction,1,LS,650000
+S01,"Design, permitting, and engineering services",soft_cost,1,LS,1050000
+S02,Construction engineering and inspection,soft_cost,1,LS,700000
