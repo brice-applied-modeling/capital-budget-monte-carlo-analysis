@@ -1,14 +1,79 @@
-# uncertainty_assumptions.yaml
+# -----------------------------------------------------------------------------
+# Cost Uncertainty Assumptions
+# -----------------------------------------------------------------------------
+# Phase 1: Engineering judgment
+# Distribution: Triangular
+# Values represent multipliers applied to baseline costs.
+# -----------------------------------------------------------------------------
 
 cost_uncertainty:
-  pipe_installation:
-    distribution: triangular
-    minimum_factor: 0.90
-    mode_factor: 1.00
-    maximum_factor: 1.25
 
-  hdd_installation:
+  C01:
+    description: Open-cut water main
     distribution: triangular
-    minimum_factor: 0.85
-    mode_factor: 1.00
-    maximum_factor: 1.40
+    minimum: 0.85
+    mode: 1.00
+    maximum: 1.25
+
+  C02:
+    description: HDD installation
+    distribution: triangular
+    minimum: 0.80
+    mode: 1.00
+    maximum: 1.40
+
+  C03:
+    description: Isolation valves and appurtenances
+    distribution: triangular
+    minimum: 0.90
+    mode: 1.00
+    maximum: 1.20
+
+  C04:
+    description: Connections and tie-ins
+    distribution: triangular
+    minimum: 0.85
+    mode: 1.00
+    maximum: 1.30
+
+  C05:
+    description: Surface restoration
+    distribution: triangular
+    minimum: 0.85
+    mode: 1.00
+    maximum: 1.25
+
+  C06:
+    description: Maintenance of traffic
+    distribution: triangular
+    minimum: 0.90
+    mode: 1.00
+    maximum: 1.25
+
+  C07:
+    description: Testing and commissioning
+    distribution: triangular
+    minimum: 0.95
+    mode: 1.00
+    maximum: 1.15
+
+  C08:
+    description: Mobilization and general conditions
+    distribution: triangular
+    minimum: 0.90
+    mode: 1.00
+    maximum: 1.20
+
+  S01:
+    description: Design, permitting and engineering
+    distribution: triangular
+    minimum: 0.95
+    mode: 1.00
+    maximum: 1.15
+
+  S02:
+    description: Construction engineering and inspection
+    distribution: triangular
+    minimum: 0.90
+    mode: 1.00
+    maximum: 1.25

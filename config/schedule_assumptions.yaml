@@ -1,0 +1,27 @@
+# -----------------------------------------------------------------------------
+# Schedule Assumptions
+# -----------------------------------------------------------------------------
+# Phase 1: Simplified schedule uncertainty
+# All durations are expressed in months.
+# All monetary values are expressed in USD.
+# -----------------------------------------------------------------------------
+
+project_schedule:
+  design_duration: 12
+  permitting_duration: 9
+  procurement_duration: 3
+  construction_duration: 18
+
+permitting_uncertainty:
+  distribution: triangular
+  minimum_duration: 6
+  mode_duration: 9
+  maximum_duration: 18
+  available_float: 3
+
+escalation:
+  annual_rate: 0.04
+
+delay_costs:
+  additional_engineering_per_month: 15000
+  additional_owner_cost_per_month: 5000

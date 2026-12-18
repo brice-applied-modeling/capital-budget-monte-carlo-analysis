@@ -45,7 +45,7 @@
 - [x] Decide to track `data/` metadata while ignoring `data/raw/`, `data/interim/`, and `data/processed/`.
 - [x] Verify Python 3.12 and uv setup (`uv sync`).
 - [x] Verify `pyproject.toml`, `uv.lock`, `.python-version`, and `.gitignore` in Git.
-- [x] Verify `config/baseline_estimate.csv` exists with ten line items and sums to **$10,734,000**.
+- [x] Verify `data/inputs/baseline_estimate.csv` exists with eleven line items and sums to **$10,734,000**.
 - [x] Verify `config/simulation.yaml` uses budget **$12,344,100** and a reproducible random seed.
 - [ ] Create or verify `uncertainty_assumptions.yaml` and `schedule_assumptions.yaml`; leave unsupported parameters `null`.
 - [ ] Create `data/source_register.csv` with documented columns and no private/raw datasets.
